@@ -1,2 +1,3 @@
 - Fixed the menu opening when its advancement is granted by other means, such as `/advancement grant @s everything`
+- Fixed Injured Pillager head and Vindicator heads showing wrong names
 - Fixed six custom heads using different profiles in 1.14-1.15 than in newer versions
