@@ -1,6 +1,7 @@
 - **Added support for Minecraft 26.4.x** ❄️
   - Bumped pack format and protocol version
 - Added `/function more_mobs:give_heads` for operators to get every custom head at once, with one shulker box per mob type (closes [#42](https://github.com/Tschipcraft/more_mobs/issues/42))
+- The Creeper Skull Skeleton, Rotting Skeleton, Warped Drowned, and Boulder Zombie now respect the add additional loot setting ([#33](https://github.com/Tschipcraft/more_mobs/issues/33))
 - Fixed the menu opening when its advancement is granted by other means, such as `/advancement grant @s everything`
 - Fixed Injured Pillager head and Vindicator heads showing wrong names
 - Fixed six custom heads using different profiles in 1.14-1.15 than in newer versions
