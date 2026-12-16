@@ -1,6 +1,5 @@
 package net.tschipcraft.moremobs.fabric;
 
-import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.server.MinecraftServer;
 
@@ -14,10 +13,7 @@ public class sendConfig {
 
     public static void sendCommand(String command, MinecraftServer server) {
         CommandSourceStack commandSource = server.createCommandSourceStack();
-        try {
-            server.getCommands().getDispatcher().execute(command, commandSource);
-        } catch (CommandSyntaxException ignored) {
-        }
+        server.getCommands().performPrefixedCommand(commandSource, command);
     }
 
 }
