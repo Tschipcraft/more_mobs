@@ -4,3 +4,4 @@
 - Saves and restores custom_name using an adjusted player_head loot table
 - Switches to using predicates for already filled head slot exclusion check
 - New particle syntax
+- Gives the custom heads in shulker boxes using item components (`give_heads`)

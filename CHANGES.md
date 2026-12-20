@@ -1,6 +1,8 @@
-- **Added support for Minecraft 26.3.x** 🌲
-  - Migrated loot tables, predicates, advancements, and particle commands to the 26.3 format
+- **Added support for Minecraft 26.4.x** ❄️
   - Bumped pack format and protocol version
-- Optimized performance of the effect loop (Thanks @SJMakin, [#38](https://github.com/Tschipcraft/more_mobs/pull/38), closes [#40](https://github.com/Tschipcraft/more_mobs/issues/40))
-- Fixed Skeleton Creeper transformation throwing an error (closes [#39](https://github.com/Tschipcraft/more_mobs/issues/39))
-- Fixed spiders not turning upside down when hanging from ceilings since 1.21.5
+- Added settings to turn off variant potion effects, Illusioner and Brown Mooshrooms spawns (closes [#33](https://github.com/Tschipcraft/more_mobs/issues/33))
+- Added `/function more_mobs:give_heads` for operators to get every custom head at once (closes [#42](https://github.com/Tschipcraft/more_mobs/issues/42))
+- Fixed Creeper Skull Skeleton, Rotting Skeleton, Warped Drowned, and Boulder Zombie not respecting the add additional loot setting
+- Fixed the menu opening when its advancement is granted by other means, such as `/advancement grant @s everything`
+- Fixed Injured Pillager head and Vindicator heads showing wrong names
+- Fixed some heads using different profile UUIDs in 1.14-1.15 than in newer versions
